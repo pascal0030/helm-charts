@@ -21,6 +21,23 @@ entries:
   bazarr:
   - apiVersion: v2
     appVersion: 25.3.20250926
+    created: "2026-12-19T09:34:34.13606499Z"
+    dependencies:
+    - name: common
+      repository: https://pascal0030.github.io/helm-charts/
+      version: 1.x.x
+    description: bazarr is a TV series collection manager for Usenet and BitTorrent
+      users.
+    digest: 77c1baab3e8a5241538525323480d6c95fd1a9ac73059626959f2bfcf562b806
+    name: bazarr
+    sources:
+    - https://hub.docker.com/r/linuxserver/bazarr
+    type: application
+    urls:
+    - bazarr-0.0.27.tgz
+    version: 0.0.27
+  - apiVersion: v2
+    appVersion: 25.3.20250926
     created: "2026-12-19T09:32:39.892620035Z"
     dependencies:
     - name: common
@@ -496,6 +513,22 @@ entries:
   lidarr:
   - apiVersion: v2
     appVersion: 25.3.20250926
+    created: "2026-12-19T09:34:34.284031579Z"
+    dependencies:
+    - name: common
+      repository: https://pascal0030.github.io/helm-charts/
+      version: 1.x.x
+    description: Lidarr is a music collection manager for Usenet and BitTorrent users.
+    digest: 69b84c09c1adc39753e4d425cc527147f426be24e75b3d01a0fd771b21c9d57b
+    name: lidarr
+    sources:
+    - https://hub.docker.com/r/linuxserver/lidarr
+    type: application
+    urls:
+    - lidarr-0.0.16.tgz
+    version: 0.0.16
+  - apiVersion: v2
+    appVersion: 25.3.20250926
     created: "2026-12-19T09:32:40.105573476Z"
     dependencies:
     - name: common
@@ -735,6 +768,22 @@ entries:
     - lidarr-0.0.1.tgz
     version: 0.0.1
   nzbget:
+  - apiVersion: v2
+    appVersion: 25.3.20250926
+    created: "2026-12-19T09:34:34.492973203Z"
+    dependencies:
+    - name: common
+      repository: https://pascal0030.github.io/helm-charts/
+      version: 1.x.x
+    description: NZBGet is a lightweight and efficient Usenet downloader
+    digest: 86eec94030fa23e168885ef24f27983889acd609bf6d2133b3b1f0c8c9700762
+    name: nzbget
+    sources:
+    - https://hub.docker.com/r/linuxserver/nzbget
+    type: application
+    urls:
+    - nzbget-0.1.4.tgz
+    version: 0.1.4
   - apiVersion: v2
     appVersion: 25.3.20250926
     created: "2026-12-19T09:32:40.353185211Z"
@@ -1178,6 +1227,22 @@ entries:
     - nzbget-0.0.1.tgz
     version: 0.0.1
   radarr:
+  - apiVersion: v2
+    appVersion: 25.3.20250926
+    created: "2026-12-19T09:34:34.705812434Z"
+    dependencies:
+    - name: common
+      repository: https://pascal0030.github.io/helm-charts/
+      version: 1.x.x
+    description: Radarr is a movie collection manager for Usenet and BitTorrent users.
+    digest: fd7e6534435cadbd7645bc8249c922604a96db751c1a39cab63d2e40406db3d0
+    name: radarr
+    sources:
+    - https://hub.docker.com/r/linuxserver/radarr
+    type: application
+    urls:
+    - radarr-0.0.30.tgz
+    version: 0.0.30
   - apiVersion: v2
     appVersion: 25.3.20250926
     created: "2026-12-19T09:32:40.559123754Z"
@@ -1645,6 +1710,23 @@ entries:
   sonarr:
   - apiVersion: v2
     appVersion: 25.3.20250926
+    created: "2026-12-19T09:34:34.8632222Z"
+    dependencies:
+    - name: common
+      repository: https://pascal0030.github.io/helm-charts/
+      version: 1.x.x
+    description: Sonarr is a TV series collection manager for Usenet and BitTorrent
+      users.
+    digest: f1f19589a90f200e4cb30fa17a1528267ceb69d2da72a926a0925e50af45249a
+    name: sonarr
+    sources:
+    - https://hub.docker.com/r/linuxserver/sonarr
+    type: application
+    urls:
+    - sonarr-0.0.16.tgz
+    version: 0.0.16
+  - apiVersion: v2
+    appVersion: 25.3.20250926
     created: "2026-12-19T09:32:40.771842236Z"
     dependencies:
     - name: common
@@ -1898,4 +1980,4 @@ entries:
     urls:
     - sonarr-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-19T09:32:40.772424109Z"
+generated: "2026-12-19T09:34:34.863764968Z"
