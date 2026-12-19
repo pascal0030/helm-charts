@@ -386,11 +386,12 @@ route:
     ## @param route.main.parentRefs List of Gateway parentRefs to attach the HTTPRoute to
     ##   Multiple parentRefs allow attaching the route to several Gateways.
     ##   Each entry may include `name`, `group`, `kind`, and `namespace`.
+    ##   Example:
+    ##     - name: cilium-gateway
+    ##       group: gateway.networking.k8s.io
+    ##       kind: Gateway
+    ##       namespace: kube-system
     parentRefs: []
-      # - name: cilium-gateway
-      #   group: gateway.networking.k8s.io
-      #   kind: Gateway
-      #   namespace: kube-system
 
 ## @section Network Policy configuration
 networkPolicy:

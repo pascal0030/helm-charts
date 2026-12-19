@@ -1,13 +1,13 @@
 {{- if .Values.route.main.enabled }}
-{{- $fullName := include "bazarr.fullname" . -}}
+{{- $fullName := include "lidarr.fullname" . -}}
 {{- $svcPort := .Values.service.port -}}
 apiVersion: gateway.networking.k8s.io/v1
 kind: HTTPRoute
 metadata:
-  name: {{ include "bazarr.fullname" . }}
+  name: {{ include "lidarr.fullname" . }}
   namespace: {{ .Release.Namespace }}
   labels:
-    {{- include "bazarr.labels" . | nindent 4 }}
+    {{- include "lidarr.labels" . | nindent 4 }}
   annotations:
   {{- with .Values.commonAnnotations }}
     {{- toYaml . | nindent 4 }}
