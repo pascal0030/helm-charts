@@ -142,6 +142,9 @@ spec:
               mountPath: {{ $nfsstorage.mountPath }}
             {{- end }}
             {{- end }}
+            {{- with .Values.extraVolumeMounts }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
         {{- if .Values.metrics.enabled }}
         - name: metrics
           image: {{ .Values.metrics.image.name }}:{{ .Values.metrics.image.tag }}
@@ -183,6 +186,9 @@ spec:
             periodSeconds: 60
           resources:
             {{- toYaml .Values.metrics.resources | nindent 12 }}
+        {{- end }}
+        {{- with .Values.extraContainers }}
+        {{- toYaml . | nindent 8 }}
         {{- end }}
       volumes:
         {{- if .Values.persistence.enabled }}
@@ -229,6 +235,9 @@ spec:
           nfs:
             server: {{ $nfsstorage.nfs.server }}
             path: {{ $nfsstorage.nfs.path }}
+        {{- end }}
+        {{- with .Values.extraVolumeSpecs }}
+        {{- toYaml . | nindent 8 }}
         {{- end }}
       {{- with .Values.nodeSelector }}
       nodeSelector:

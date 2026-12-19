@@ -47,6 +47,9 @@ The following table lists the configurable parameters of the lidarr chart and th
 | `extraSecrets`                    | Additional secrets to mount                         | `[]`                   |
 | `extraVolumes`                    | Additional PVCs to mount                            | `[]`                   |
 | `nfsVolumes`                      | Additional NFS volumes to mount                     | `[]`                   |
+| `extraContainers`                 | Additional sidecar containers (raw specs)           | `[]`                   |
+| `extraVolumeMounts`               | Additional volumeMounts for the main container      | `[]`                   |
+| `extraVolumeSpecs`                | Additional pod volumes (raw volume specs)           | `[]`                   |
 | `livenessProbe.enabled`           | Enable liveness probe                               | `true`                 |
 | `readinessProbe.enabled`          | Enable readiness probe                              | `true`                 |
 | `startupProbe.enabled`            | Enable startup probe                                | `false`                |

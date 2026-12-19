@@ -449,6 +449,36 @@ nfsVolumes: []
 ##    nfs:
 ##      server: 192.168.x.x
 ##      path: /downloads
+## @param extraContainers Additional containers (sidecars) for the pod, as raw Kubernetes container specs
+## Passed through verbatim, so anything a container spec allows is allowed here. A sidecar that
+## mounts a remote filesystem for bazarr needs a volume both containers share: declare it in
+## extraVolumeSpecs, mount it in the sidecar here, and mount it into bazarr with extraVolumeMounts.
+extraContainers: []
+##  - name: rclone
+##    image: rclone/rclone:latest
+##    args: ["mount", "remote:", "/data/remote", "--allow-other"]
+##    securityContext:
+##      privileged: true
+##    volumeMounts:
+##      - name: remote
+##        mountPath: /data/remote
+##        mountPropagation: Bidirectional
+##
+## @param extraVolumeMounts Additional volumeMounts for the bazarr container, as raw volumeMount specs
+## extraVolumes and nfsVolumes above cover a PVC and an NFS export with a fixed shape. This is the
+## escape hatch for everything they cannot say, such as mountPropagation, subPath or readOnly.
+extraVolumeMounts: []
+##  - name: remote
+##    mountPath: /data/remote
+##    mountPropagation: HostToContainer
+##    readOnly: true
+##
+## @param extraVolumeSpecs Additional pod volumes, as raw Kubernetes volume specs
+## Named separately from extraVolumes because that one takes a PVC in a fixed shape; this one takes
+## the volume source itself, so emptyDir, hostPath, secret and the rest are all reachable.
+extraVolumeSpecs: []
+##  - name: remote
+##    emptyDir: {}
 extraConfigMaps: []
 ##  - name: extraConfigMap
 ##    mountPath: /mnt/tmp
@@ -537,7 +567,7 @@ route:
     ## @param route.main.parentRefs List of Gateway parentRefs to attach the HTTPRoute to
     ##   Multiple parentRefs allow attaching the route to several Gateways.
     ##   Each entry may include `name`, `group`, `kind`, and `namespace`.
-    parentRefs:
+    parentRefs: []
       # - name: cilium-gateway
       #   group: gateway.networking.k8s.io
       #   kind: Gateway

@@ -106,6 +106,18 @@
         }
       }
     },
+    "extraContainers": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+    "extraVolumeMounts": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+    "extraVolumeSpecs": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
     "nfsVolumes": {
       "type": "array",
       "items": {
